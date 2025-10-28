@@ -1,0 +1,23 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Pearl E",
+            "email": "pearl@gmail.com",
+            "password": "Qwerty.1",
+            "createdAt": "2025-10-28T16:21:10+01:00"
+        }
+    ],
+    "tickets": [
+        {
+            "id": 1,
+            "title": "ssssssss",
+            "description": "sssssssssss",
+            "status": "open",
+            "priority": "medium",
+            "userId": 1,
+            "createdAt": "2025-10-28T16:52:46+01:00",
+            "updatedAt": "2025-10-28T16:52:46+01:00"
+        }
+    ]
+}

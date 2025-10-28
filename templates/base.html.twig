@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}FlexiTicket{% endblock %}</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+    {% if not hide_header %}
+        {% include 'partials/header.html.twig' %}
+    {% endif %}
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    {% if flash_message %}
+        <div class="toast {{ flash_message.type }}">
+            <div class="toast-content">
+                <span>{{ flash_message.message }}</span>
+                <button class="toast-close" onclick="this.parentElement.parentElement.remove()">×</button>
+            </div>
+        </div>
+    {% endif %}
+
+    <script src="/assets/js/app.js"></script>
+</body>
+</html>

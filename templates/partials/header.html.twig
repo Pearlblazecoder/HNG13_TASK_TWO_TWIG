@@ -1,0 +1,20 @@
+<header class="header">
+    <div class="container">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="/" class="brand-link">
+                    <h2>FlexiTicket</h2>
+                </a>
+            </div>
+            <div class="nav-links">
+                {% if current_user %}
+                    <a href="/dashboard" class="nav-link">Dashboard</a>
+                    <a href="/tickets" class="nav-link">Tickets</a>
+                {% else %}
+                    <a href="/auth/login" class="nav-link">Dashboard</a>
+                    <a href="/auth/login" class="nav-link">Tickets</a>
+                {% endif %}
+            </div>
+        </nav>
+    </div>
+</header>

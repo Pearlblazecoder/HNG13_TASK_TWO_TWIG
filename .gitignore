@@ -1,0 +1,55 @@
+# Dependencies
+/vendor/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Runtime data
+/data/database.json  # Exclude the database file
+/sessions/
+
+# Cache
+/cache/
+/tmp/
+
+# Composer
+composer.lock
+composer.phar
+
+# Deployment
+/build/
+/deploy/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local development
+.phpunit.result.cache
+/phpunit.xml
+
+# Testing
+/coverage/
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Local configuration
+/config/local.php
+/config/local.yml

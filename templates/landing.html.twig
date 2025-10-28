@@ -1,0 +1,67 @@
+{% extends "base.html.twig" %}
+
+{% block title %}TicketFlow - Streamline Your Support{% endblock %}
+
+{% block content %}
+<div class="landing-page">
+    <!-- Hero Section with Wave Background -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="wave"></div>
+            <div class="circle circle-1"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Streamline Your Support with TicketFlow
+                </h1>
+                <p class="hero-description">
+                    The ultimate ticket management solution for teams of all sizes. 
+                    Track, prioritize, and resolve issues efficiently with our intuitive platform.
+                </p>
+                <div class="hero-actions">
+                    <a href="/auth/login" class="btn btn-primary">
+                        Login
+                    </a>
+                    <a href="/auth/signup" class="btn btn-primary">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Fast & Efficient</h3>
+                    <p>Manage tickets with lightning speed and intuitive workflows.</p>
+                </div>
+                <div class="feature-card card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Team Collaboration</h3>
+                    <p>Work together seamlessly with your team on complex issues.</p>
+                </div>
+                <div class="feature-card card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Advanced Analytics</h3>
+                    <p>Gain insights with comprehensive reporting and dashboards.</p>
+                </div>
+            </div>
+        </div>
+        <div class="circle circle-2"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 TicketFlow. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</div>
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends "base.html.twig" %}
+
+{% block title %}Dashboard - FlexiTicket{% endblock %}
+
+{% block content %}
+<div class="dashboard-page">
+    <div class="container">
+        <header class="dashboard-header">
+            <h1>Dashboard</h1>
+            <a href="/logout" class="btn btn-secondary">Logout</a>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card card">
+                <h3>Total Tickets</h3>
+                <div class="stat-number">{{ stats.total }}</div>
+            </div>
+            
+            <div class="stat-card card">
+                <h3>Open</h3>
+                <div class="stat-number" style="color: #10B981">
+                    {{ stats.open }}
+                </div>
+            </div>
+            
+            <div class="stat-card card">
+                <h3>In Progress</h3>
+                <div class="stat-number" style="color: #F59E0B">
+                    {{ stats.inProgress }}
+                </div>
+            </div>
+            
+            <div class="stat-card card">
+                <h3>Closed</h3>
+                <div class="stat-number" style="color: #6B7280">
+                    {{ stats.closed }}
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-actions">
+            <a href="/tickets" class="btn btn-primary">
+                Manage Tickets
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}
